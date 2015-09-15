@@ -1,5 +1,3 @@
-## Buttonヘルパー
-
 ### ヘルパーの設定
 
 	public $helpers = array(
