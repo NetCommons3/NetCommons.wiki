@@ -22,4 +22,5 @@
 		),
 	);
 	
-	※コンテンツの編集・削除に関しては、コンテンツの中身自体をチェックする必要があるため、別な方法でチェックを行う。
+※コンテンツの編集・削除に関しては、コンテンツの中身自体をチェックする必要があるため、別な方法でチェックを行う。
+[Workflowプラグイン::編集権限チェック](https://github.com/NetCommons3/Workflow/wiki#workflowbehaviorcaneditworkflowcontent)、[Workflowプラグイン::削除権限チェック](https://github.com/NetCommons3/Workflow/wiki#workflowbehaviorcandeleteworkflowcontent)を参照
