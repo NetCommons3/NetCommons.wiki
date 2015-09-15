@@ -4,9 +4,22 @@
 
 	public $components = array(
 		'NetCommons.Permission' => array(
-			//アクセスの権限
 			'allow' => array(
 				'edit' => 'block_permission_editable',
 			),
 		),
 	);
+
+もしくは、
+
+	public $components = array(
+		'NetCommons.Permission' => array(
+			'allow' => array(
+				'add,edit,delete' => 'content_creatable',
+				'reply' => 'content_comment_creatable',
+				'approve' => 'content_comment_publishable',
+			),
+		),
+	);
+	
+	※コンテンツの編集・削除に関しては、コンテンツの中身自体をチェックする必要があるため、別な方法でチェックを行う。
