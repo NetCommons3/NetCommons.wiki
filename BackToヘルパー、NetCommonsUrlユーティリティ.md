@@ -3,6 +3,7 @@
 ### button()
 
 キャンセルや閉じるなどで使用する<button>タグを表示する。
+
 ※pageButton()、indexButton()から呼ばれる
 
 ### pageButton()
