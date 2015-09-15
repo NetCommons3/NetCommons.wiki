@@ -2,39 +2,35 @@
 
 ### button()
 
-キャンセルや閉じるなどで使用する<button>タグを表示する。
-
+キャンセルや閉じるなどで使用する<button>タグを表示する。<br>
 ※pageButton()、indexButton()から呼ばれる
 
 ### pageButton()
 
-プラグインURLからページURLに遷移する<button>タグを表示する。
-
+プラグインURLからページURLに遷移する<button>タグを表示する。<br>
 ※未使用
 
 ### indexButton()
 
-一覧表示画面に遷移する<button>タグを表示する。
+一覧表示画面に遷移する<button>タグを表示する。<br>
 厳密には、plugins.default_actionフィールド、plugins.default_setting_actionフィールドに遷移する。
 
 ※未使用
 
 ### linkButton()
 
-キャンセルや閉じるなどで使用する<a class="btn btn-default">タグを表示する。
+キャンセルや閉じるなどで使用する<a class="btn btn-default">タグを表示する。<br>
 ※pageLinkButton()、indexLinkButton()から呼ばれる
 
 ### pageLinkButton()
 
-プラグインURLからページURLに遷移する<a class="btn btn-default">タグを表示する。
-
+プラグインURLからページURLに遷移する<a class="btn btn-default">タグを表示する。<br>
 ※未使用
 
 ### indexLinkButton()
 
-一覧表示画面に遷移する<a class="btn btn-default">タグを表示する。
-厳密には、plugins.default_actionフィールド、plugins.default_setting_actionフィールドに遷移する。
-
+一覧表示画面に遷移する<a class="btn btn-default">タグを表示する。<br>
+厳密には、plugins.default_actionフィールド、plugins.default_setting_actionフィールドに遷移する。<br>
 ※未使用
 
 ## NetCommonsUrlユーティリティ
