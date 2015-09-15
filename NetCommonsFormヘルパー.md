@@ -30,7 +30,7 @@ FormHelper::radio()をオーバライドし、共通的な属性を設定する�
 
 ### wysiwyg()
 
-Wysiwygを表示するためのメソッド
+Wysiwygを表示する
 
 	<?php echo $this->NetCommonsForm->wysiwyg('Announcement.content', array(
 			'label' => __d('announcements', 'Content'),
