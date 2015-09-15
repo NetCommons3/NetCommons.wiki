@@ -3,7 +3,7 @@
 ### button()
 
 キャンセルや閉じるなどで使用する<button>タグを表示する。
-※単独で使用することは少ない。
+※pageButton()、indexButton()から呼ばれる
 
 ### pageButton()
 
@@ -21,16 +21,20 @@
 ### linkButton()
 
 キャンセルや閉じるなどで使用する<a class="btn btn-default">タグを表示する。
+※pageLinkButton()、indexLinkButton()から呼ばれる
 
 ### pageLinkButton()
 
 プラグインURLからページURLに遷移する<a class="btn btn-default">タグを表示する。
+
+※未使用
 
 ### indexLinkButton()
 
 一覧表示画面に遷移する<a class="btn btn-default">タグを表示する。
 厳密には、plugins.default_actionフィールド、plugins.default_setting_actionフィールドに遷移する。
 
+※未使用
 
 ## NetCommonsUrlユーティリティ
 
