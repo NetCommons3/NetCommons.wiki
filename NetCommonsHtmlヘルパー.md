@@ -1,4 +1,4 @@
-## NetCommonsHtmlヘルパー
+NetCommons内の共通的な設定をして、HtmlHelperを読みだすためのヘルパー
 
 ### script()
 
