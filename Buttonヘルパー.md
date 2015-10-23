@@ -10,6 +10,19 @@
 
 	<?php echo $this->Button->addLink('', null, array('tooltip' => __d('bbses', 'Create article'))); ?>
 
+第一引数：title 
+　　ボタンに表示するテキスト文字列を設定
+　　未設定時は”＋”アイコンのみが表示される
+第二引数：url
+    未設定時は、内部で自動的に[プラグイン名]/addの値が設定される。
+　　デフォルトのURLに合わない場合は、自分で設定する。
+　　設定するのは配列。
+　　contrller
+    action
+    frame_id
+    block_id
+　　上記要素をインデックスに持つ配列値を渡す
+
 #### 編集ボタン　editLink()
 
 	<?php echo $this->Button->editLink('', array('key' => $faqQuestion['FaqQuestion']['key']), array(
