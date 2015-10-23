@@ -24,7 +24,7 @@
 
 　　設定するのは配列。
 
-　　contrller
+    controller
 
     action
 
